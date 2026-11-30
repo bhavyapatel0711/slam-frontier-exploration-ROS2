@@ -2,6 +2,8 @@
 
 A simulated rover that builds a map with SLAM Toolbox and navigates to frontiers with Nav2. This is the navigation/exploration project on its own, without the cylinder detector or pickup workflow.
 
+Completed as part of [WinteROS 2025](https://gymkhana.iitb.ac.in/instiapp/event/winteros-bootcamp--electronics-and-robotics-club-c538d1c6), a ROS bootcamp conducted by the Electronics and Robotics Club (ERC), IIT Bombay. Package and model provenance is documented in [Attribution](docs/ATTRIBUTION.md).
+
 ![RViz map and LiDAR scan from the independent frontier run](docs/evidence/slam-frontier-rviz.png)
 
 This screenshot was captured while the independent explorer was running. Nav2 accepted frontier goals during the same run. The map image shows explored free space, unknown space, obstacles, and live LiDAR points; it is a frame from an ongoing run rather than a claim that every cell was covered.
