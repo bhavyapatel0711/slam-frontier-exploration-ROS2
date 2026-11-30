@@ -1,4 +1,4 @@
-# ROS 2 SLAM and Frontier Explorer
+# SLAM Frontier Exploration ROS2
 
 A simulated rover that builds a map with SLAM Toolbox and navigates to frontiers with Nav2. This is the navigation/exploration project on its own, without the cylinder detector or pickup workflow.
 
@@ -13,7 +13,7 @@ This screenshot was captured while the independent explorer was running. Nav2 ac
 - `src/erc_trajectory_server`: robot path publisher.
 - `models/`: offline Gazebo models referenced by the world.
 
-The same robot and exploration packages appear in the final-project repository because that project extends this system with perception and manipulation. Each repository builds independently. The final pickup launch was excluded here because it needs packages outside this navigation project.
+The same robot and exploration packages appear in [ROS2 Autonomous Pickup and Exploration](https://github.com/bhavyapatel0711/ROS2-autonomous-pickup-and-exploration), which extends this system with perception and manipulation. Each repository builds independently. The final pickup launch was excluded here because it needs packages outside this navigation project.
 
 ## Requirements and build
 
